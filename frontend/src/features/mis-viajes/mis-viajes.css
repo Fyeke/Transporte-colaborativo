@@ -1,0 +1,110 @@
+.viajes-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 390px;
+  width: 100%;
+  min-height: 680px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 35px 24px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.logo-viajes {
+  width: 110px;
+  height: auto;
+  margin-bottom: 18px;
+  object-fit: contain;
+}
+
+.boton-titulo-amarillo {
+  width: 100%;
+  background-color: #f1c40f;
+  color: #000000;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.formulario-viajes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tarjeta-viaje {
+  border: 2px solid #444444;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.fila-ruta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.etiqueta-naranja {
+  flex: 1;
+  background-color: #ff9900;
+  border: 1.5px solid #444444;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #000000;
+  text-align: center;
+}
+
+.etiqueta-amarilla {
+  flex: 1;
+  background-color: #f1c40f;
+  border: 1.5px solid #444444;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #000000;
+  text-align: center;
+}
+
+.fila-inferior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.fila-inferior .etiqueta-amarilla {
+  flex: 0 1 auto;
+}
+
+.fila-inferior .boton-primario {
+  background-color: #cc3300;
+  color: #ffffff;
+  border: 1.5px solid #333333;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  font-size: 14px;
+  color: #555555;
+  padding: 20px 0;
+}

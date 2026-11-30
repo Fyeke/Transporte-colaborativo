@@ -4,6 +4,7 @@ import RegistroPage from '../features/autenticacion/pages/RegistroPage';
 import RecuperarPage from '../features/autenticacion/pages/RecuperarPage';
 import MenuPage from '../features/menu-principal/pages/MenuPage';
 import ExplorarPage from '../features/explorar/pages/ExplorarPage';
+import MisViajesPage from '../features/mis-viajes/pages/MisViajesPage';
 
 function AppRouter() {
   return (
@@ -15,6 +16,7 @@ function AppRouter() {
         <Route path="/menu" element={<MenuPage />} />
         <Route path="*" element={<Navigate to="/login" />} />
         <Route path="/explorar" element={<ExplorarPage />} />
+        <Route path="/mis-viajes" element={<MisViajesPage />} />
       </Routes>
     </BrowserRouter>
   );
