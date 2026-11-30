@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 function useRegistro() {
   const [rolRegistro, setRolRegistro] = useState('Pasajero');
@@ -6,7 +7,9 @@ function useRegistro() {
   const [esValido, setEsValido] = useState(false);
   const [seIntentoEnviar, setSeIntentoEnviar] = useState(false);
 
+  const navegar = useNavigate();
 
+  
   const [datosRegistro, setDatosRegistro] = useState({
     nombre: '',
     apellido: '',
@@ -50,9 +53,7 @@ function useRegistro() {
   setEsValido(false);
   setMensajeAlerta('! La placa debe tener exactamente 6 caracteres !');
   return;
-}
-
-
+  }
     if (
       !datosRegistro.nombre ||
       !datosRegistro.apellido ||
@@ -74,8 +75,7 @@ function useRegistro() {
       return;
     }
 
-    setEsValido(true);
-    setMensajeAlerta('Datos ingresados correctamente ✓');
+    navegar('/menu');
   };
 
   return {

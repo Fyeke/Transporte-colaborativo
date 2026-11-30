@@ -16,6 +16,7 @@ function useRecuperar() {
 
     setEsValido(true);
     setMensajeAlerta('Hemos enviado un enlace de recuperación a tu correo ✓');
+
   };
 
   return {

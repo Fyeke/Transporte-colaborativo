@@ -1,6 +1,9 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 function useAutenticacion() {
+  const navegar = useNavigate();
+
   const [rolSeleccionado, setRolSeleccionado] = useState('Usuario');
   const [usuario, setUsuario] = useState('');
   const [contrasenia, setContrasenia] = useState('');
@@ -29,10 +32,8 @@ function useAutenticacion() {
       setMensajeAlerta('! La contraseña debe tener mínimo 6 caracteres !');
       return;
     }
-
-    setEsValido(true);
-    setMensajeAlerta('Datos ingresados correctamente ✓');
     
+    navegar('/menu');
   };
 
   return {
