@@ -5,7 +5,7 @@ import RecuperarPage from '../features/autenticacion/pages/RecuperarPage';
 import MenuPage from '../features/menu-principal/pages/MenuPage';
 import ExplorarPage from '../features/explorar/pages/ExplorarPage';
 import MisViajesPage from '../features/mis-viajes/pages/MisViajesPage';
-
+import NotificacionesPage from '../features/notificaciones/pages/NotificacionesPage';
 function AppRouter() {
   return (
     <BrowserRouter>
@@ -17,6 +17,8 @@ function AppRouter() {
         <Route path="*" element={<Navigate to="/login" />} />
         <Route path="/explorar" element={<ExplorarPage />} />
         <Route path="/mis-viajes" element={<MisViajesPage />} />
+        <Route path="/notificaciones" element={<NotificacionesPage />} />
+
       </Routes>
     </BrowserRouter>
   );
