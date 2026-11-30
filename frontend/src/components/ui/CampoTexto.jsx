@@ -6,7 +6,7 @@ function CampoTexto({etiqueta,tipo = 'text',identificador,valor,alCambiar,marcad
     <div className="campo-texto">
       <label htmlFor={identificador}>{etiqueta}</label>
       <div className="campo-texto-contenedor">
-        <input id={identificador} type={tipo} value={valor} onChange={alCambiar} placeholder={marcador} className={`campo-texto-input ${estadoValidacion}`}/>
+        <input id={identificador} type={tipo} value={valor} onChange={alCambiar} placeholder={marcador} className={`campo-texto-entrada ${estadoValidacion}`}/>
         
         {estadoValidacion === 'valido' && (
           <span className="icono-valido">✓</span>

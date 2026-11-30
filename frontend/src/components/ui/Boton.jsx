@@ -1,7 +1,7 @@
-function Boton({ texto, tipo ='button', alHacerClic , variante = 'primario', estaDeshabilitado = false})  {
+function Boton({ texto, tipo ='button', alHacerClic , variante = 'primario', esDeshabilitado = false})  {
   
 return (
-  <button type={tipo} onClick={alHacerClic} disabled ={estaDeshabilitado} className={`boton boton-${variante}`}>{texto}</button>
+  <button type={tipo} onClick={alHacerClic} disabled ={esDeshabilitado} className={`boton boton-${variante}`}>{texto}</button>
 );
 
 }
