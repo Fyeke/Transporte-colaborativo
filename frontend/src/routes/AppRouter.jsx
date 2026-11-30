@@ -3,6 +3,7 @@ import LoginSesionPage from '../features/autenticacion/pages/LoginSesionPage';
 import RegistroPage from '../features/autenticacion/pages/RegistroPage';
 import RecuperarPage from '../features/autenticacion/pages/RecuperarPage';
 import MenuPage from '../features/menu-principal/pages/MenuPage';
+import ExplorarPage from '../features/explorar/pages/ExplorarPage';
 
 function AppRouter() {
   return (
@@ -13,6 +14,7 @@ function AppRouter() {
         <Route path="/recuperar" element={<RecuperarPage />} />
         <Route path="/menu" element={<MenuPage />} />
         <Route path="*" element={<Navigate to="/login" />} />
+        <Route path="/explorar" element={<ExplorarPage />} />
       </Routes>
     </BrowserRouter>
   );
