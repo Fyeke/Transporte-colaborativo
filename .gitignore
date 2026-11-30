@@ -1,4 +1,4 @@
-git # 1. Dependencias (Node.js y React)
+# 1. Dependencias (Node.js y React)
 node_modules/
 
 # 2. Variables de entorno (Contraseñas y llaves secretas)

@@ -1,0 +1,324 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Century Gothic', 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+}
+
+.inicio-panel {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  max-width: 450px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 480px) {
+  .inicio-panel {
+    max-width: 100%;
+    padding: 25px;
+    box-shadow: none;
+  }
+}
+
+.portada-app {
+  width: 120px;
+  height: auto;
+  margin-bottom: 25px;
+  object-fit: contain;
+}
+
+.selector-roles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.division {
+  width: 2px;
+  height: 22px;
+  background-color: #333333;
+  display: inline-block;
+}
+
+.boton-usuario,
+.boton-administrador {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.boton-usuario {
+  color: #cc3300;
+}
+
+.boton-administrador {
+  color: #ff9900;
+}
+
+.selector-roles .activo {
+  border-bottom: 2px solid currentColor;
+}
+
+.formulario-inicio-sesion {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+  align-items: stretch;
+}
+
+.mensaje-error {
+  width: 100%;
+  color: #d93025;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.mensaje-exito {
+  width: 100%;
+  color: #188038;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.campos-inicio-sesion {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.campo-texto {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-texto label {
+  margin-bottom: 4px;
+}
+
+.campo-texto-entrada {
+  width: 100%;
+  padding: 10px;
+  background-color: #d9d9d9;
+  border: 2px solid #555555;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  outline: none;
+  font-size: 14px;
+}
+
+.recordar-inicio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+
+.enlace-olvido {
+  color: #000000;
+  font-size: 13px;
+  text-decoration: underline;
+  display: inline-block;
+}
+
+.formulario-aceptacion {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 120px;
+}
+
+.formulario-aceptacion .boton-primario {
+  width: 100%;
+  flex: 1; min-height: 120px;
+  background-color: #ff9900;
+  color: #000000;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.formulario-aceptacion .boton-primario:hover {
+  background-color: #e08500;
+}
+
+.formulario-aceptacion .boton-secundario {
+  width: 100%;
+  padding: 8px;
+  background-color: #f1c40f;
+  color: #000000;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.formulario-aceptacion .boton-secundario:hover {
+  background-color: #d4ac0d;
+}
+
+.formulario-registro {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-registro .campo-texto label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+}
+.rol-seleccionado-registro {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.rol-seleccionado-registro .boton-pasajero,
+.rol-seleccionado-registro .boton-conductor {
+  flex: 1;
+  padding: 9px 12px;
+  border: 2px solid #555555;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.rol-seleccionado-registro .boton-pasajero {
+  background-color: #ff9900;
+}
+.rol-seleccionado-registro .boton-conductor {
+  background-color: #f1c40f;
+}
+.rol-seleccionado-registro .activo {
+  border: 4.0px solid #444444;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+.acciones-registro {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.acciones-registro .boton-secundario {
+  flex: 1;
+  padding: 10px 14px;
+  background-color: #ff9900;
+  color: #000000;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.acciones-registro .boton-secundario:hover {
+ background-color: #e08500;
+}
+
+.acciones-registro .boton-primario {
+  flex: 1;
+  padding: 10px 14px;
+  background-color: #f1c40f;
+  color: #000000;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.acciones-registro .boton-primario:hover {
+ background-color: #d4ac0d;
+}
+.campo-texto-contenedor {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.campo-texto-contenedor .campo-texto-entrada {
+  margin-bottom: 0;
+  padding-right: 34px;
+}
+
+.icono-valido {
+  position: absolute;
+  right: 12px;
+  color: #188038;
+  font-size: 16px;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.icono-invalido {
+  position: absolute;
+  right: 12px;
+  color: #d93025;
+  font-size: 16px;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+select.campo-texto-entrada {
+  cursor: pointer;
+}
+
+select.campo-texto-entrada ~ .icono-valido,
+select.campo-texto-entrada ~ .icono-invalido {
+  right: 30px;
+}
